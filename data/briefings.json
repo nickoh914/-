@@ -1,6 +1,57 @@
 {
-  "updated_at": "等待首次发布",
-  "briefings": [],
-  "watch_next": [],
-  "sources": []
+  "updated_at": "2027-01-01 15:00 MYT",
+  "briefings": [
+    {
+      "title": "马来西亚｜巫统部长继续履职，扎希不再担任部长",
+      "summary": "安华确认巫统其他部长继续履职，扎希不再担任内阁部长。1月6日将召开新年首次内阁会议，1月9日巫统特别代表大会值得关注。",
+      "published_at": "2027-01-01 15:00 MYT"
+    },
+    {
+      "title": "中国／台湾｜习近平呼吁和平统一",
+      "summary": "习近平在新年讲话中呼吁推动两岸和平发展与统一。赖清德则强调台湾应维持现状、加强防卫及社会韧性。",
+      "published_at": "2027-01-01"
+    },
+    {
+      "title": "台湾／美国｜赖清德强调台美关系稳固",
+      "summary": "赖清德表示台美关系仍然稳固，并希望美国尽快批准相关对台军售。他也反驳将台湾半导体产业归为中国的说法。",
+      "published_at": "2027-01-01"
+    },
+    {
+      "title": "美国／中国｜汽车贸易摩擦升温",
+      "summary": "中国反对美国限制中国汽车进入美国市场的新法案，并表示将适时采取反制措施。后续需观察贸易措施是否进一步扩大。",
+      "published_at": "2027-01-01"
+    }
+  ],
+  "watch_next": [
+    {
+      "title": "1月6日：马来西亚内阁会议",
+      "detail": "关注内阁安排及政府稳定性。"
+    },
+    {
+      "title": "1月9日：巫统特别代表大会",
+      "detail": "关注巫统对团结政府的后续决定。"
+    },
+    {
+      "title": "台海及中美贸易",
+      "detail": "持续关注两岸关系与中美贸易政策变化。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "BERNAMA",
+      "url": "https://www.bernama.com/en/general/news.php?id=2653780"
+    },
+    {
+      "name": "AP News",
+      "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
+    },
+    {
+      "name": "AsiaOne",
+      "url": "https://www.asiaone.com/lite?page=123"
+    }
+  ]
 }
