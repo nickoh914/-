@@ -1,57 +1,146 @@
 {
-  "updated_at": "2027-01-01 15:00 MYT",
+  "updated_at": "2027-01-02 15:07 MYT",
   "briefings": [
     {
-      "title": "马来西亚｜巫统部长继续履职，扎希不再担任部长",
-      "summary": "安华确认巫统其他部长继续履职，扎希不再担任内阁部长。1月6日将召开新年首次内阁会议，1月9日巫统特别代表大会值得关注。",
-      "published_at": "2027-01-01 15:00 MYT"
+      "region": "马来西亚",
+      "title": "安华谴责美以对伊朗的新一轮军事打击，呼吁立即停火",
+      "summary": "首相安华于1月2日谴责美国与以色列对伊朗发动的新一轮打击，呼吁停止攻击并恢复谈判；同时提醒身处相关地区的马来西亚公民与我国外交使团保持联系。这是马来西亚对当天中东局势升级作出的最新公开回应。",
+      "confirmed_facts": [
+        "马来西亚首相安华于2027年1月2日公开谴责美以对伊朗的新一轮打击，并呼吁华盛顿与德黑兰重返谈判桌。",
+        "安华提醒身处相关地区的马来西亚公民与马来西亚外交使团保持联系，并遵循当局建议。"
+      ],
+      "parties_claims": [
+        "安华认为有关打击侵犯伊朗主权及违反《联合国宪章》；这是马来西亚首相对事件的法律与政治判断。"
+      ],
+      "analysis": [
+        "马来西亚的公开回应显示，政府将中东局势与国际法、区域稳定及海外公民安全联系起来。"
+      ],
+      "malaysia_impact": "短期需关注中东局势对马来西亚公民安全、能源市场及国际航运的潜在影响；目前不宜把潜在风险描述为已经发生的国内经济冲击。",
+      "published_at": "2027-01-02 13:31 MYT",
+      "sources": [
+        {
+          "name": "BERNAMA｜2027-01-02",
+          "url": "https://www.bernama.com/en/region/news.php?id=2654216",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Malay Mail｜2027-01-02",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/anwar-condemns-renewed-us-israeli-strikes-on-iran-appeals-to-incoming-us-congress-to-help-end-attacks/249288",
+          "published_at": "2027-01-02"
+        }
+      ]
     },
     {
-      "title": "中国／台湾｜习近平呼吁和平统一",
-      "summary": "习近平在新年讲话中呼吁推动两岸和平发展与统一。赖清德则强调台湾应维持现状、加强防卫及社会韧性。",
-      "published_at": "2027-01-01"
+      "region": "台湾",
+      "title": "美国签署NASA授权法案，台湾称将深化双方民用太空合作",
+      "summary": "台湾外交部1月1日表示，美国总统特朗普已签署《2026年美国国家航空暨太空总署授权法案》。台湾外交部称，法案纳入台美太空合作相关内容，要求美国相关部门在法案生效后90天内协调寻求扩大与台湾的民用太空合作，涵盖大气研究、卫星计划及科学教育等领域。",
+      "confirmed_facts": [
+        "美国白宫于美东时间2026年12月31日宣布特朗普签署《2026年NASA授权法案》。",
+        "台湾外交部于2027年1月1日发布声明，欢迎法案完成立法程序，并说明法案要求相关美国部门在90天内协调寻求扩大与台湾的民用太空合作。"
+      ],
+      "parties_claims": [
+        "台湾外交部认为法案将为台美深化民用太空合作奠定基础。"
+      ],
+      "analysis": [
+        "这项立法为台美科技合作增加制度性依据，但具体项目、执行范围与进度仍需等待美国相关部门后续安排。"
+      ],
+      "malaysia_impact": "对马来西亚及东南亚的直接影响暂不明显；值得观察的是太空科技、卫星应用及区域科研合作是否出现新的跨国机会。",
+      "published_at": "2027-01-01",
+      "sources": [
+        {
+          "name": "台湾外交部｜2027-01-01",
+          "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=123717",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "Taipei Times｜2027-01-02",
+          "url": "https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870485",
+          "published_at": "2027-01-02"
+        }
+      ]
     },
     {
-      "title": "台湾／美国｜赖清德强调台美关系稳固",
-      "summary": "赖清德表示台美关系仍然稳固，并希望美国尽快批准相关对台军售。他也反驳将台湾半导体产业归为中国的说法。",
-      "published_at": "2027-01-01"
-    },
-    {
-      "title": "美国／中国｜汽车贸易摩擦升温",
-      "summary": "中国反对美国限制中国汽车进入美国市场的新法案，并表示将适时采取反制措施。后续需观察贸易措施是否进一步扩大。",
-      "published_at": "2027-01-01"
+      "region": "美国",
+      "title": "美以对伊朗恢复军事打击；民主党准备推动战争权力决议",
+      "summary": "美国与以色列于1月2日对伊朗发动新一轮军事打击，伊朗随后作出军事回应。美国新一届国会即将于1月3日开议，民主党议员准备提出战争权力决议，试图限制未经国会授权的军事行动。军事行动的范围、持续时间及国会措施的实际效果仍有待观察。",
+      "confirmed_facts": [
+        "路透社于2027年1月2日报道美国与以色列对伊朗发动新一轮打击。",
+        "美联社于2027年1月2日报道，民主党议员正准备就伊朗及古巴相关军事行动推动战争权力决议。"
+      ],
+      "parties_claims": [
+        "特朗普政府称军事行动旨在应对伊朗构成的安全威胁；有关威胁及行动必要性的判断属于美国政府立场。",
+        "民主党议员认为国会应对未经授权的军事行动加强监督，并要求行政部门说明行动理由及后果。"
+      ],
+      "analysis": [
+        "中东军事局势与美国国内权力制衡在同一时间交织。国会决议能否通过、是否会遭总统否决，以及能否改变军事行动，均不能预先视为定局。"
+      ],
+      "malaysia_impact": "若冲突持续扩大，马来西亚及东南亚需留意能源价格、海上运输保险与航运路线风险，以及在中东的公民安全。以上属于风险观察，并非已确认的经济损失。",
+      "published_at": "2027-01-02",
+      "sources": [
+        {
+          "name": "Reuters｜2027-01-02",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "AP News｜2027-01-02",
+          "url": "https://apnews.com/article/ee915efaebf05114470a206e7ac2956d",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Reuters｜2027-01-02",
+          "url": "https://www.reuters.com/world/us/with-strikes-cuba-iran-trump-looks-past-risks-his-legacy-2027-01-02/",
+          "published_at": "2027-01-02"
+        }
+      ]
     }
   ],
   "watch_next": [
     {
-      "title": "1月6日：马来西亚内阁会议",
-      "detail": "关注内阁安排及政府稳定性。"
+      "title": "1月3日｜美国新一届国会开议",
+      "detail": "观察民主党战争权力决议的提出与推进，以及国会如何监督政府对伊朗的军事行动。"
     },
     {
-      "title": "1月9日：巫统特别代表大会",
-      "detail": "关注巫统对团结政府的后续决定。"
+      "title": "中东局势｜军事行动与外交接触",
+      "detail": "观察美以与伊朗是否继续升级，以及地区国家推动降温的外交努力。"
     },
     {
-      "title": "台海及中美贸易",
-      "detail": "持续关注两岸关系与中美贸易政策变化。"
+      "title": "马来西亚｜海外公民安全与官方回应",
+      "detail": "关注外交部及驻当地使领馆是否发布进一步安全提醒。"
+    },
+    {
+      "title": "台湾｜台美太空合作落实",
+      "detail": "留意法案生效后的90天协调安排及相关部门公布的合作计划。"
+    },
+    {
+      "title": "1月6日及1月9日｜马来西亚内阁会议与巫统特大",
+      "detail": "持续观察国内政治安排；本期午后更新未发现足以改变上午判断的新进展。"
     }
   ],
   "sources": [
     {
-      "name": "BERNAMA",
-      "url": "https://www.bernama.com/en/general/news.php?id=2653780"
+      "name": "BERNAMA｜安华谴责美以打击伊朗｜2027-01-02",
+      "url": "https://www.bernama.com/en/region/news.php?id=2654216"
     },
     {
-      "name": "AP News",
-      "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67"
+      "name": "Malay Mail｜安华呼吁停止攻击｜2027-01-02",
+      "url": "https://www.malaymail.com/news/malaysia/2027/01/02/anwar-condemns-renewed-us-israeli-strikes-on-iran-appeals-to-incoming-us-congress-to-help-end-attacks/249288"
     },
     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
+      "name": "台湾外交部｜NASA授权法案与台美太空合作｜2027-01-01",
+      "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=123717"
     },
     {
-      "name": "AsiaOne",
-      "url": "https://www.asiaone.com/lite?page=123"
+      "name": "Taipei Times｜特朗普签署NASA法案｜2027-01-02",
+      "url": "https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870485"
+    },
+    {
+      "name": "Reuters｜美以对伊朗新一轮打击｜2027-01-01/02",
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+    },
+    {
+      "name": "AP News｜民主党准备战争权力决议｜2027-01-02",
+      "url": "https://apnews.com/article/ee915efaebf05114470a206e7ac2956d"
     }
   ]
 }
