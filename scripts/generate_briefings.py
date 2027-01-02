@@ -34,7 +34,7 @@ def get_output_text(data):
 def main():
  key=os.environ.get("OPENAI_API_KEY","").strip()
  if not key:
-  print("OPENAI_API_KEY missing; AI generation skipped; existing data preserved."); return
+  raise RuntimeError("OPENAI_API_KEY is missing. Add it under Settings > Secrets and variables > Actions as OPENAI_API_KEY; refusing to report a successful run with stale briefing data.")
  items=[]
  for name,url in FEEDS:
   try: items.extend(get_items(name,url))
